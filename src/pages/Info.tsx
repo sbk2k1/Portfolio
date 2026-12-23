@@ -8,10 +8,12 @@ import { motion } from "framer-motion";
 const portrait = "/assets/portrait.jpg";
 
 const experience = [
-  { year: "2024 — NOW", role: "Executive (Data, AI, Platform)", company: "RPSG VENTURES" },
-  { year: "2022 — 2022", role: "Data Science Intern", company: "CONTELLIGENZ" },
-  { year: "2022 — 2022", role: "Backend Intern", company: "COURSENATOR" },
-  { year: "2020 — 2024", role: "B.Tech CSE", company: "KGEC (GPA 9.32 / 9.4)" },
+  { year: "2026 — 2028", role: "MBA", company: "IIM SHILLONG" },
+  { year: "OCT 2024 — JUN 2026", role: "Executive, IT (earlier Management Trainee)", company: "RPSG VENTURES" },
+  { year: "MAY — JUL 2023", role: "Intern, IT: legacy portfolio and monitoring", company: "RPSG VENTURES" },
+  { year: "JUN — NOV 2022", role: "Intern, Data Science", company: "CONTELLIGENZ" },
+  { year: "JAN — APR 2022", role: "Intern, Backend Engineering", company: "COURSENATOR" },
+  { year: "2020 — 2024", role: "B.Tech, Computer Science", company: "KGEC (93.20%)" },
 ];
 
 const Info = () => {
@@ -61,27 +63,30 @@ const Info = () => {
         <div className="max-w-4xl">
           <ScrollReveal>
             <h2 className="font-display text-3xl md:text-5xl font-light text-foreground leading-tight">
-              <SplitText text="a data-focused engineer building production systems from Kolkata, India" />
+              <SplitText text="a consultant at heart, who embeds with the business and delivers the outcome" />
             </h2>
           </ScrollReveal>
 
           <ScrollReveal delay={0.2} className="mt-12">
             <p className="font-display text-lg text-foreground/70 leading-relaxed max-w-3xl">
-              I am targeting data roles across Data Science, Data Engineering,
-              and ML platforms while also contributing strongly across software
-              engineering, backend architecture, web development, and DevOps.
-              I completed B.Tech in Computer Science and Engineering from KGEC
-              and focus on shipping end-to-end systems that move business
-              metrics, not just prototypes.
+              I am an MBA candidate (Class of 2028) at IIM Shillong, with 20
+              months of experience inside RPSG Ventures, a large Indian
+              conglomerate with power distribution and retail businesses. I started in
+              engineering, but the work that mattered most was never about the
+              code. It was about finding the real problem, getting the right
+              people aligned, and making sure the solution changed a number
+              the business cares about.
             </p>
           </ScrollReveal>
 
           <ScrollReveal delay={0.3} className="mt-8">
             <p className="font-display text-lg text-foreground/70 leading-relaxed max-w-3xl">
-              Recent work spans CRM and billing data pipelines, load
-              forecasting, LLM-enabled inspection automation, voicebot/IVR
-              orchestration, and production health monitoring across large-scale
-              utility operations.
+              That is how I think about forward-deployed work: sit with the
+              team closest to the problem, scope tightly, ship something real,
+              and stay until it is adopted. I have done this across operations,
+              customer service, analytics and AI in a business serving millions
+              of consumers. I am now building the strategy, finance and
+              leadership toolkit to do it at a larger scale.
             </p>
           </ScrollReveal>
         </div>
@@ -91,16 +96,16 @@ const Info = () => {
       <section className="px-6 md:px-10 py-16 border-y border-border">
         <div className="grid grid-cols-2 md:grid-cols-3 gap-12">
           <ScrollReveal>
-            <p className="text-massive text-6xl md:text-8xl text-foreground">3.8M+</p>
-            <p className="font-mono-nav text-muted-foreground mt-2">USERS COVERED</p>
+            <p className="text-massive text-6xl md:text-8xl text-foreground">₹9M</p>
+            <p className="font-mono-nav text-muted-foreground mt-2">MARGIN EXPANSION</p>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>
-            <p className="text-massive text-6xl md:text-8xl text-foreground">16x</p>
-            <p className="font-mono-nav text-muted-foreground mt-2">PIPELINE SPEEDUP</p>
+            <p className="text-massive text-6xl md:text-8xl text-foreground">96%</p>
+            <p className="font-mono-nav text-muted-foreground mt-2">LESS REPORTING TIME</p>
           </ScrollReveal>
           <ScrollReveal delay={0.2}>
-            <p className="font-mono-nav text-muted-foreground mt-2">100+ REPORTS / DAY</p>
-            <p className="font-mono-nav text-muted-foreground">LLM-ASSISTED DECISION AUTOMATION</p>
+            <p className="text-massive text-6xl md:text-8xl text-foreground">3.8M</p>
+            <p className="font-mono-nav text-muted-foreground mt-2">CONSUMERS SERVED</p>
           </ScrollReveal>
         </div>
       </section>
@@ -109,10 +114,10 @@ const Info = () => {
       <section className="px-6 md:px-10 py-20 md:py-32">
         <ScrollReveal>
           <h3 className="font-display text-2xl md:text-4xl font-bold text-foreground leading-snug max-w-3xl">
-            I BUILD SYSTEMS WHERE{" "}
-            <span className="text-gold">data quality</span>,{" "}
-            <span className="text-gold">model reliability</span>, and{" "}
-            <span className="text-gold">engineering rigor</span> work together
+            I WORK WHERE{" "}
+            <span className="text-gold">strategy</span>,{" "}
+            <span className="text-gold">operations</span>, and{" "}
+            <span className="text-gold">technology</span> meet the customer
           </h3>
         </ScrollReveal>
 
@@ -120,18 +125,18 @@ const Info = () => {
           {[
             {
               num: "01",
-              title: "Data-First Execution",
-              desc: "From ingestion to decisions, I focus on clean pipelines, robust validation, and measurable impact. I enjoy translating ambiguous business problems into clear data workflows.",
+              title: "Structure the Problem",
+              desc: "I start by turning an ambiguous business situation into a clear question, a hypothesis and a way to measure success. Training through the McKinsey Forward programme and the BCG strategy simulation sharpened a habit I already had.",
             },
             {
               num: "02",
-              title: "Full-Stack Delivery",
-              desc: "I can own the full lifecycle: model experiments, backend APIs, web interfaces, CI/CD, monitoring, and infra. This lets me ship quickly without compromising system quality.",
+              title: "Deploy, Don't Just Advise",
+              desc: "I stay close to the work through pilot, rollout and adoption. Because I can build and prototype myself, I can move from recommendation to working solution without long hand-offs.",
             },
             {
               num: "03",
-              title: "Applied AI Mindset",
-              desc: "I use LLMs and ML where they create real operational leverage. My approach prioritizes reliability, observability, and maintainability over one-off demos.",
+              title: "AI With a Business Case",
+              desc: "I use AI where it changes the economics: lower cost, faster decisions, better service. If a simpler process fix does the job, I will say so. Every initiative has an owner, a metric and a payback story.",
             },
           ].map((item, i) => (
             <ScrollReveal key={i} delay={i * 0.15}>
@@ -150,7 +155,7 @@ const Info = () => {
       {/* Experience */}
       <section className="px-6 md:px-10 py-20 border-t border-border">
         <ScrollReveal>
-          <p className="bracket-text mb-12">[EXPERIENCE]</p>
+          <p className="bracket-text mb-12">[EXPERIENCE & EDUCATION]</p>
         </ScrollReveal>
 
         {experience.map((item, i) => (
@@ -173,7 +178,7 @@ const Info = () => {
       {/* Services */}
       <section className="py-20">
         <ScrollReveal>
-          <p className="bracket-text px-6 md:px-10 mb-8">[EXPERTISE AND SERVICES]</p>
+          <p className="bracket-text px-6 md:px-10 mb-8">[HOW I CAN HELP]</p>
         </ScrollReveal>
         <ServicesMarquee />
       </section>

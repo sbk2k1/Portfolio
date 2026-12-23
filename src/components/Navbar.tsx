@@ -3,8 +3,8 @@ import { motion } from "framer-motion";
 
 const navItems = [
   { label: "HOME", path: "/" },
-  { label: "WORK", path: "/work" },
-  { label: "INFO", path: "/info" },
+  { label: "IMPACT", path: "/work" },
+  { label: "ABOUT", path: "/info" },
 ];
 
 const Navbar = () => {

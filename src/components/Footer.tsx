@@ -15,15 +15,15 @@ const Footer = () => {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.25, 0.4, 0.25, 1] }}
         >
-          <p className="bracket-text mb-6">[GET IN TOUCH]</p>
+          <p className="bracket-text mb-6">[OPEN TO CONSULTING & STRATEGY CONVERSATIONS]</p>
           <h2 className="text-massive text-massive-section text-foreground">
             LET'S
           </h2>
           <h2 className="text-massive text-6xl md:text-8xl font-light italic text-gold my-4">
-            CREATE
+            SOLVE
           </h2>
           <h2 className="text-massive text-massive-section text-foreground">
-            VALUE
+            TOGETHER
           </h2>
         </motion.div>
       </div>
@@ -47,7 +47,7 @@ const Footer = () => {
             className="font-mono-nav text-muted-foreground hover:text-gold transition-colors group flex items-center gap-2"
           >
             <span className="text-gold opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-            GITHUB
+            BUILDS
           </a>
           <a
             href="https://highonbugs.sbk2k1.in/"
@@ -56,7 +56,7 @@ const Footer = () => {
             className="font-mono-nav text-muted-foreground hover:text-gold transition-colors group flex items-center gap-2"
           >
             <span className="text-gold opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-            BLOG
+            WRITING
           </a>
         </div>
 
